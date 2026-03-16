@@ -124,8 +124,8 @@ app.post("/api/check", async (req, res) => {
       attackType: null,
       confidence: 0
     }));
-    const mlDetected = mlResult.isMalicious;
-    const isDefaced = mlDetected || newHash !== storage.baseline.hash;
+    const baselineChanged = newHash !== storage.baseline.hash;
+    const isDefaced = baselineChanged;
     const timestamp = new Date().toISOString();
     const transaction = isDefaced ? blockchainLogger(newHash) : null;
     const newLog = {

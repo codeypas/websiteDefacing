@@ -7,10 +7,16 @@
   color-scheme: light;
 }
 
-body {
-  @apply bg-slate-50 text-slate-900;
+*, *::before, *::after {
+  box-sizing: border-box;
 }
 
-.card {
-  @apply rounded-2xl border border-slate-200 bg-white p-6 shadow-sm;
+body {
+  @apply bg-slate-50 text-slate-900;
+  min-height: 100vh;
+}
+
+::selection {
+  background: rgba(16, 185, 129, 0.4);
+  color: #0f172a;
 }

@@ -1,0 +1,27 @@
+{
+  "batch": "2026-04-03",
+  "failures": [],
+  "manifestPath": "/Users/bijaythapa/Desktop/8th sem/Research intern/WebDefacing/backend/ml/data/manifest.json",
+  "requestTimeoutMs": 20000,
+  "retryCount": 2,
+  "retryDelayMs": 1500,
+  "seedCatalogPath": "/Users/bijaythapa/Desktop/8th sem/Research intern/WebDefacing/backend/ml/data/seed_urls.js",
+  "seedsAttempted": 8,
+  "seedsCaptured": 8,
+  "seedsFailed": 0,
+  "summary": {
+    "byCategory": {
+      "docs": 1,
+      "universities": 1,
+      "government": 1,
+      "news": 1,
+      "commerce": 1,
+      "healthcare": 1,
+      "nonprofits": 1,
+      "companies": 1
+    },
+    "bySplit": {
+      "train": 8
+    }
+  }
+}

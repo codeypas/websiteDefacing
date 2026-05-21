@@ -1,4 +1,13 @@
 node_modules/
 /frontend/node_modules/
+/frontend/dist/
 /backend/node_modules/
 .DS_Store
+backend/data/artifacts/
+backend/ml/data/generated/
+backend/ml/data/generated-manifest.json
+backend/ml/data/generated-training-rows.json
+backend/ml/data/feedback_queue.json
+backend/ml/data/manifest.json
+backend/ml/data/training_rows.json
+backend/ml/models/metrics.json

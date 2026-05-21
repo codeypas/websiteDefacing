@@ -1,0 +1,34 @@
+[
+  {
+    "sample_id": "bootstrap-clean-1",
+    "url": "https://docs.acme.local/",
+    "source_type": "bootstrap_clean",
+    "label": "safe",
+    "attack_family": "clean",
+    "metadata": {
+      "category": "docs",
+      "seedSource": "bootstrap_local"
+    },
+    "html_path": "bootstrap-clean-1.html",
+    "screenshot_path": null,
+    "baseline_sample_id": null,
+    "captured_at": "2026-03-30T00:00:00.000Z",
+    "split": "train"
+  },
+  {
+    "sample_id": "bootstrap-clean-2",
+    "url": "https://university.local/",
+    "source_type": "bootstrap_clean",
+    "label": "safe",
+    "attack_family": "clean",
+    "metadata": {
+      "category": "universities",
+      "seedSource": "bootstrap_local"
+    },
+    "html_path": "bootstrap-clean-2.html",
+    "screenshot_path": null,
+    "baseline_sample_id": null,
+    "captured_at": "2026-03-30T00:00:00.000Z",
+    "split": "validation"
+  }
+]

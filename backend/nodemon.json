@@ -1,0 +1,16 @@
+{
+  "watch": [
+    "server.js",
+    "lib",
+    "ml",
+    "utils"
+  ],
+  "ignore": [
+    "data/storage.json",
+    "data/artifacts/**",
+    "ml/data/**",
+    "ml/models/**",
+    "test/**"
+  ],
+  "ext": "js,json,py"
+}

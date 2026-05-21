@@ -4,12 +4,20 @@
   "private": true,
   "scripts": {
     "dev": "nodemon server.js",
-    "start": "node server.js"
+    "start": "node server.js",
+    "ml:collect": "node ml/collect_snapshots.js",
+    "ml:generate": "node ml/generate_synthetic_dataset.js",
+    "ml:rows": "node ml/build_training_rows.js",
+    "ml:train": "python3 ml/train.py",
+    "ml:validate": "node ml/validate_manifest.js",
+    "test": "node --test"
   },
   "dependencies": {
-    "cheerio": "^1.0.0-rc.12",
+    "cheerio": "1.0.0-rc.12",
     "cors": "^2.8.5",
-    "express": "^4.18.2"
+    "express": "^4.18.2",
+    "jimp": "^1.6.0",
+    "playwright-core": "^1.54.2"
   },
   "devDependencies": {
     "nodemon": "^3.0.1"
